@@ -30,3 +30,4 @@ C:\amudhaaspapi\ContosoPizza\obj\Debug\net8.0\refint\ContosoPizza.dll
 C:\amudhaaspapi\ContosoPizza\obj\Debug\net8.0\ContosoPizza.pdb
 C:\amudhaaspapi\ContosoPizza\obj\Debug\net8.0\ContosoPizza.genruntimeconfig.cache
 C:\amudhaaspapi\ContosoPizza\obj\Debug\net8.0\ref\ContosoPizza.dll
+C:\amudhaaspapi\ContosoPizza\obj\Debug\net8.0\ContosoPizza.sourcelink.json
